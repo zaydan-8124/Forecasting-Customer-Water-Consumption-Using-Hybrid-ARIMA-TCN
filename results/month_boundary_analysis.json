@@ -1,0 +1,39 @@
+{
+ "share_pairs_cross": 0.12534818941504178,
+ "Naive": {
+  "MAPE_within": 1.0021316532740294,
+  "MAPE_cross": 5.224866733235903,
+  "share_abs_err_cross": 0.4276536713882005,
+  "share_se_cross": 0.7298266272523335
+ },
+ "ETS(A,N,A) weekly": {
+  "MAPE_within": 0.9868460115247948,
+  "MAPE_cross": 5.2731158876258855,
+  "share_abs_err_cross": 0.43367620905544485,
+  "share_se_cross": 0.7333210572289748
+ },
+ "ARIMA(2,0,0)": {
+  "MAPE_within": 1.1235443043580957,
+  "MAPE_cross": 4.641992323552856,
+  "share_abs_err_cross": 0.371899836592322,
+  "share_se_cross": 0.6432780467943101
+ },
+ "ARIMA(1,0,1)": {
+  "MAPE_within": 1.1236300278444167,
+  "MAPE_cross": 4.641742426956106,
+  "share_abs_err_cross": 0.3718694400271969,
+  "share_se_cross": 0.6431629304613842
+ },
+ "TCN": {
+  "MAPE_within": 1.2268771661316091,
+  "MAPE_cross": 4.5218921314484835,
+  "share_abs_err_cross": 0.3456372541297741,
+  "share_se_cross": 0.5865770383900407
+ },
+ "Hybrid ARIMA(1,0,1)-TCN": {
+  "MAPE_within": 1.1230525048400457,
+  "MAPE_cross": 4.593593797547221,
+  "share_abs_err_cross": 0.3695568861000325,
+  "share_se_cross": 0.6388470286399679
+ }
+}
